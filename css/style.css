@@ -1,0 +1,995 @@
+/*========================== general style ===============================*/
+
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Exo:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+div img {
+  width: 100%;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+.float-left {
+  float: left;
+}
+
+.float-right {
+  float: right;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+.text-blue {
+  color: #1d4ed8;
+}
+
+.bg-blue {
+  background-color: #1d4ed8;
+}
+
+.text-gray {
+  color: rgb(82, 81, 81);
+}
+
+.text-bold {
+  font-weight: bold;
+}
+
+.font-13px {
+  font-size: 13px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.inline-block {
+  display: inline-block;
+}
+
+.text-gold {
+  color: rgb(223, 190, 3);
+}
+
+/*========================== header lable ===============================*/
+
+.header-lable {
+  background-color: #1d4ed8;
+}
+
+.header-lable .support p {
+  margin-right: 10px;
+  color: white;
+  padding-inline: 5px;
+}
+
+.languages {
+  margin-top: 16px;
+}
+
+.languages select {
+  background-color: transparent;
+  border-style: none;
+  color: white;
+  margin-left: 5px;
+}
+
+.languages select option {
+  color: white;
+  background-color: black;
+}
+
+.languages select option:checked {
+  color: black;
+  background-color: white;
+}
+
+/*========================== navbar section ===============================*/
+
+.logo img {
+  width: 150px;
+}
+
+.logo {
+  width: 40%;
+}
+
+.nav-links {
+  margin: auto;
+}
+
+nav {
+  padding-block: 20px;
+}
+
+.logo,
+.icons {
+  padding-top: 10px;
+}
+
+.nav-links ul li {
+  float: left;
+  margin-inline: 20px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.nav-links a {
+  color: black;
+}
+
+.nav-links a:hover,
+.icons i:hover {
+  color: #1d4ed8;
+}
+
+.icons i {
+  margin-left: 15px;
+  font-size: 25px;
+}
+
+/*========================== Hero section ===============================*/
+
+#home-section {
+  background-color: #f3f4f6;
+  padding-block: 60px;
+}
+
+.home-heading-title {
+  margin-top: 60px;
+  position: relative;
+  padding-top: 40px;
+}
+
+.home-heading-title h1 {
+  font-size: 80px;
+  font-weight: 700;
+  margin: 0;
+  padding: 0;
+}
+
+.home-heading-title h2 {
+  position: absolute;
+  top: 10px;
+  left: 3px;
+  font-family: "Dancing Script", cursive;
+  font-weight: 400;
+  color: #1d4ed8;
+}
+
+.home-heading-title p {
+  margin-top: 0px;
+  font-size: 25px;
+  font-weight: 500;
+  position: absolute;
+  bottom: 60px;
+  left: 3px;
+}
+
+.home-heading-title .btn {
+  margin-top: 60px;
+  padding: 15px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  border-style: solid;
+}
+
+.btn-shop {
+  background-color: #1d4ed8;
+  color: white;
+  border-color: transparent;
+  margin-right: 25px;
+  transition: background-color 0.2s ease-in;
+}
+
+.btn-read {
+  color: #1d4ed8;
+  background-color: transparent;
+  border: 2px solid #1d4ed8;
+  transition: background-color 0.2s ease-in;
+}
+
+.btn-shop:hover {
+  background-color: transparent;
+  color: #1d4ed8;
+  border: 2px solid #1d4ed8;
+}
+
+.btn-read:hover {
+  background-color: #1d4ed8;
+  color: white;
+}
+
+.hero-banar {
+  width: 400px;
+}
+
+/*========================== Features section ===============================*/
+
+.feature-box {
+  width: 25%;
+  margin-block: 50px;
+}
+
+.feature-icon {
+  font-size: 40px;
+  margin-right: 20px;
+  color: #1546cd;
+}
+
+.feature-box div p,
+.feature-box div span {
+  margin-block: 0px;
+}
+
+.feature-box div p {
+  padding-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.feature-box div span {
+  font-size: 12px;
+  font-weight: 300;
+}
+
+/*========================== New Arrivals section ===============================*/
+
+.product-1 {
+  width: 50%;
+  position: relative;
+}
+
+.product-1-layer {
+  position: absolute;
+  top: 50px;
+  right: 50px;
+  text-align: right;
+}
+
+.product-1-layer h2 {
+  font-size: 40px;
+  margin-block: 0px;
+  color: #2f2f30;
+}
+
+.product-1-layer p {
+  margin-block: 0px;
+  font-size: 18px;
+}
+
+.product-1-layer button {
+  background-color: transparent;
+  margin-top: 20px;
+  font-size: 16px;
+  padding: 10px 15px;
+  border: 2px solid rgb(79, 79, 79);
+  color: rgb(79, 79, 79);
+  border-radius: 20px;
+}
+
+.product-1-layer button:hover {
+  background-color: #1546cd;
+  color: white;
+  border-style: none;
+  transition: background-color 0.1s ease-in;
+}
+
+.product {
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.product img {
+  width: 100%;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.product-4 img {
+  height: 260px;
+}
+
+.product:hover img {
+  transform: scale(1.2);
+}
+
+.product-2,
+.product-3 {
+  width: 24%;
+  margin-bottom: 13px;
+}
+
+.product-2 {
+  margin-left: 13px;
+  position: relative;
+}
+
+.product-3 {
+  position: relative;
+}
+
+.product-2-layer,
+.product-3-layer {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.product-2-layer h2,
+.product-3-layer h2,
+.product-4-layer h2 {
+  color: white;
+  margin-top: 0px;
+}
+
+.product-2-layer p,
+.product-3-layer p {
+  background-color: #2563eb;
+  color: white;
+  width: fit-content;
+  padding-inline: 5px;
+  border-radius: 3px;
+  font-size: 14px;
+  margin-bottom: 0px;
+}
+
+.product-3-layer button:hover {
+  transform: translateX(10px);
+}
+
+.product-4-layer button:hover {
+  transform: translateX(10px);
+}
+
+.product-2-layer button,
+.product-3-layer button,
+.product-4-layer button {
+  transition: transform 0.4s ease-in;
+  margin-top: 80px;
+  border-style: none;
+  background-color: transparent;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+}
+
+.product-4 {
+  width: 49%;
+  position: relative;
+}
+
+.product-4-layer {
+  position: absolute;
+  top: 50px;
+  left: 30px;
+}
+
+.product-4-layer h2,
+.product-4-layer p {
+  margin-block: 0px;
+  color: white;
+}
+
+.product-4-layer h2 {
+  font-size: 30px;
+}
+
+.product-4-layer button {
+  padding-left: 0;
+  margin-top: 20px;
+}
+
+.product-2-layer button:hover {
+  transform: translateX(10px);
+}
+
+.black-layer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.174);
+}
+
+/*========================== Featured Products section ===============================*/
+
+#featured-products-section {
+  padding-block: 60px;
+}
+
+.products-heading-title h2 {
+  font-size: 30px;
+  margin-bottom: 0;
+  margin-left: 30px;
+}
+
+.products-heading-title ul {
+  margin-top: 5px;
+}
+
+.products-heading-title ul li {
+  margin-right: 15px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.products-heading-title a {
+  color: black;
+}
+
+.product-card-img img {
+  display: block;
+}
+
+.secondary-img {
+  opacity: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  transition: opacity 0.4s ease-in;
+}
+
+.product-card-img {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-card-img::before {
+  content: "Quick View";
+  position: absolute;
+  color: white;
+  background-color: #1546cd;
+  font-size: 20px;
+  width: 100%;
+  text-align: center;
+  bottom: -35px;
+  transition: transform 0.6s ease;
+  z-index: 10;
+}
+
+.product-card:hover .product-card-img::before {
+  transform: translateY(-35px);
+}
+
+.product-card:hover .secondary-img {
+  opacity: 1;
+}
+
+.product-card {
+  width: 18%;
+  background-color: transparent;
+  padding: 10px;
+  margin-top: 50px;
+}
+
+.product-card h3 {
+  font-weight: 500;
+  color: #4e5159;
+  font-size: 17px;
+  margin-block: 7px;
+}
+
+.product-card h3:hover {
+  color: #1546cd;
+}
+
+.product-card :nth-child(1) {
+  font-size: 14px;
+}
+
+.product-card p {
+  margin-block: 0px;
+}
+
+.product-card h4 {
+  margin-top: 7px;
+}
+
+.product-card span {
+  color: red;
+  font-size: 15px;
+  font-weight: 400;
+  text-decoration: line-through;
+}
+
+.product-card:hover {
+  box-shadow:
+    0 4px 4px 0 rgba(0, 0, 0, 0.2),
+    0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.product-card .card-action {
+  padding-top: 20px;
+  opacity: 0;
+  transition: opacity 0.5s ease-in;
+}
+
+.product-card:hover .card-action {
+  opacity: 1;
+}
+
+.product-card .card-action .btn-add {
+  font-size: 16px;
+  padding: 8px 12px;
+  color: white;
+  background-color: #1546cd;
+  border-style: none;
+  margin-right: 30px;
+}
+
+.card-action p {
+  font-size: 20px;
+  padding-top: 5px;
+}
+
+.card-action p :nth-child(1) {
+  font-size: 20px;
+  padding-right: 5px;
+}
+
+.fa-heart:hover {
+  color: #1546cd;
+}
+
+.fa-shuffle:hover {
+  color: #1546cd;
+}
+
+/* ================== more men and women wear ================= */
+
+.fation-card {
+  position: relative;
+  width: 49%;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-block: 70px;
+}
+
+.fation-card-img img {
+  transition: transform 0.4s ease-in;
+  display: block;
+}
+
+.fation-card-layer {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+}
+
+.fation-card-layer h2 {
+  font-size: 40px;
+  color: #363738;
+  margin-block: 0px;
+}
+
+.fation-card-layer p {
+  font-size: 25px;
+  margin-block: 0;
+  color: rgb(122, 121, 121);
+  margin-left: 3px;
+}
+
+.fation-card-layer p span {
+  color: #2563eb;
+}
+
+.fation-card-layer button {
+  margin-top: 15px;
+  transition: transform 0.4s ease-in;
+  border-style: none;
+  background-color: transparent;
+  font-size: 17px;
+  font-weight: 600;
+  color: black;
+}
+
+.fation-card-layer button:hover {
+  transform: translateX(10px);
+}
+
+.fation-card:hover img {
+  transform: scale(1.1);
+}
+
+/* ================== Featured Categories ================= */
+
+.categories-title h2 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 500;
+  margin-top: 0;
+}
+
+.categories {
+  padding-top: 60px;
+}
+
+.category-card {
+  width: 19%;
+  float: left;
+  position: relative;
+  box-shadow: 10px 4px 10px rgba(0, 0, 0, 0.08);
+  margin-right: 10px;
+}
+
+.category-img {
+  transition: transform 1s ease;
+}
+
+.category-img img {
+  display: block;
+}
+
+.category-card-lable {
+  position: absolute;
+  text-align: center;
+  width: 120px;
+  height: 60px;
+  margin: auto;
+  bottom: 50px;
+  left: 20px;
+  right: 20px;
+  padding: 20px 40px;
+  background-color: rgba(255, 255, 255, 0.845);
+}
+
+.category-card-lable h3 {
+  color: black;
+  margin: 0;
+  font-weight: 500;
+}
+
+.category-card:hover .category-img {
+  transform: scale(0.95);
+}
+
+.category-card:hover h3 {
+  color: #1546cd;
+}
+
+.category-card span {
+  font-size: 14px;
+  color: rgb(94, 94, 94);
+  font-weight: 500;
+}
+
+/* ================== Brands section ================= */
+
+.all-brands {
+  background-color: #f5f5f9;
+  padding-block: 50px;
+  border-block: 1px solid rgb(226, 225, 225);
+  margin: auto;
+}
+
+.brand-heading h2 {
+  font-size: 25px;
+  font-weight: 500;
+  margin-bottom: 50px;
+  color: #333333;
+}
+
+#brands-section {
+  padding-block: 50px;
+}
+
+#brands-section .brand-heading {
+  text-align: center;
+}
+
+.brand-card {
+  width: 14%;
+  height: 50px;
+  float: left;
+  margin-left: 4px;
+}
+
+.brand-logo {
+  width: 175px;
+  position: relative;
+}
+
+.brand-logo img {
+  filter: opacity(65%);
+  transition: filter 0.3s ease;
+}
+
+.brand-card:hover .brand-logo img {
+  filter: opacity(100%);
+}
+
+/* ================== Last News section ================= */
+
+#last-news-section {
+  padding-block: 50px;
+}
+
+.lastnews-heading {
+  text-align: center;
+}
+
+.lastnews-heading h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-top: 0px;
+  color: #333333;
+  position: relative;
+}
+
+.lastnews-heading h2::after {
+  content: "";
+  position: absolute;
+  height: 4px;
+  width: 80px;
+  background-color: #1546cd;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.all-news-cards {
+  margin-top: 50px;
+}
+
+.news-card {
+  width: 31%;
+  margin-right: 31px;
+}
+
+.news-card-img {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.news-card-img img {
+  transition:
+    transform 0.5s ease-in,
+    filter 0.5s ease-in;
+  filter: blur(2px);
+}
+
+.news-card:hover .news-card-img img {
+  transform: scale(1.05);
+  filter: blur(0px);
+}
+
+.news-details h2 {
+  margin-block: 5px;
+  font-size: 20px;
+  color: #333333;
+}
+
+.news-details h2:hover {
+  color: #1546cd;
+}
+
+.news-details p {
+  margin-block: 10px;
+  font-size: 14px;
+  color: #4e5159;
+}
+
+.news-details :nth-child(1):hover {
+  color: #1546cd;
+}
+
+.news-details span {
+  font-size: 13px;
+  font-weight: 300;
+  color: #4e5159;
+}
+
+.news-details span:hover {
+  color: #1546cd;
+}
+
+.news-details button {
+  transition: transform 0.4s ease-in;
+  margin-top: 15px;
+  border-style: none;
+  background-color: transparent;
+  font-size: 18px;
+  font-weight: 400;
+  color: black;
+  padding-left: 0;
+}
+
+.news-details button:hover {
+  transform: translateX(10px);
+  color: #1546cd;
+}
+
+/* ====================== Subscribtion section ================= */
+
+#Subscribtion-section {
+  background-color: #2563eb;
+  padding-block: 20px;
+  margin-top: 50px;
+}
+
+.subscribtion-title h2 {
+  font-size: 30px;
+  color: white;
+  margin-bottom: 0px;
+}
+
+.subscribtion-title p {
+  color: rgba(255, 255, 255, 0.68);
+  margin-top: 5px;
+  font-weight: 400;
+}
+
+.Subscribtion-form {
+  padding-top: 30px;
+  position: relative;
+}
+
+.Subscribtion-form input {
+  font-size: 16px;
+  font-weight: 200;
+  width: 400px;
+  height: 47px;
+  border-radius: 30px;
+  padding: 5px 10px;
+  border-style: none;
+}
+
+.Subscribtion-form button {
+  background-color: rgba(0, 0, 0, 0.868);
+  font-size: 16px;
+  font-weight: 500;
+  padding: 15px 20px;
+  border-radius: 25px;
+  color: white;
+  border-style: none;
+  position: absolute;
+  right: 5px;
+  bottom: 4px;
+  transition: transform 0.5s ease;
+}
+
+.Subscribtion-form input[placeholder] {
+  text-indent: 10px;
+}
+
+.Subscribtion-form button:hover {
+  transform: scale(1.06);
+  background-color: black;
+}
+
+/* ====================== Footer ================= */
+
+#footer {
+  background-color: rgb(231, 231, 231);
+  padding-block: 50px;
+  border-bottom: 2px solid #9494975d;
+}
+
+.footer-container {
+  width: 80%;
+  margin: auto;
+}
+
+.logo img {
+  width: 150px;
+}
+
+.logo {
+  width: 40%;
+}
+
+.footer-card {
+  width: 24%;
+  margin-right: 12px;
+}
+
+.footer-card h3 {
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
+.footer-card p {
+  margin-bottom: 10px;
+  color: #4b5563;
+  font-weight: 400;
+  line-height: 30px;
+}
+.footer-card ul li {
+  margin-bottom: 10px;
+}
+
+.footer-card span {
+  margin-right: 10px;
+  color: #2563eb;
+}
+
+.footer-card a {
+  color: #4b5563;
+}
+
+.footer-card a:hover {
+  color: #2563eb;
+}
+
+/* payments - rights */
+
+.rights-payments {
+  padding-block: 15px;
+}
+
+.payments ul li {
+  float: right;
+}
+
+.rights p {
+  margin-top: 25px;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.rights p span {
+  font-weight: 500;
+}
+
+.payments i {
+  font-size: 50px;
+  margin-left: 20px;
+  color: rgb(228, 190, 141);
+}
+
+.fa-cc-paypal:hover {
+  color: #2563eb;
+}
+
+.fa-cc-amazon-pay:hover {
+  color: orangered;
+}
+
+.fa-cc-apple-pay:hover {
+  color: #333333;
+}
+
+.fa-cc-discover:hover {
+  color: chocolate;
+}
+
+.fa-cc-mastercard:hover {
+  color: rgb(183, 3, 3);
+}
+
+.fa-cc-visa:hover {
+  color: forestgreen;
+}
+
+.payments i {
+  transition: transform 0.5s ease;
+}
+
+.payments i:hover {
+  transform: translateY(-5px);
+}
